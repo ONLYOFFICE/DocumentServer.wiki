@@ -1,7 +1,7 @@
 # Autostart plugin
 
-There are two variants how to run a plugin after you open a document.
-## First
+There are several variants how to run a plugin after you open a document.
+## Using DocumentServer config
 If you have only documentserver without test example, you need to change the configuration of documentserver. You can find it in 
 
 `/etc/onlyoffice/documentserver/default.json` for Linux, and 
@@ -15,7 +15,7 @@ Example:
 "plugins":{ "uri":"/sdkjs-plugins", "autostart":[ "asc.{C36DFFB5-08F0-4A68-B829-5FB1F7D49726}" ] }
 ```
 
-## Second
+## Using DocumentServer Test Example
 If you have a test example like [this](https://api.onlyoffice.com/editors/demopreview), you can change the other configuration file. In our node.js text example it is placed in 
 
 `/etc/onlyoffice/documentserver-example/default.json` for Linux, and 
