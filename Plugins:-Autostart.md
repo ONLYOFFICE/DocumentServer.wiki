@@ -15,7 +15,7 @@ Example:
 "plugins":{ "uri":"/sdkjs-plugins", "autostart":[ "asc.{C36DFFB5-08F0-4A68-B829-5FB1F7D49726}" ] }
 ```
 
-## Using DocumentServer Test Example
+## Using DocumentServer Test Example config
 If you have a test example like [this](https://api.onlyoffice.com/editors/demopreview), you can change the other configuration file. In our node.js text example it is placed in 
 
 `/etc/onlyoffice/documentserver-example/default.json` for Linux, and 
