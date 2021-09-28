@@ -15,23 +15,23 @@
 * [wordpress][14] - The WordPress plugin allows users to publish documents as articles on their WordPress websites directly
 
 ## Need to install by yourself
-* [apertium][15] - Quickly translate the selected text into other languages. Сопровождающий документ по плагину.
+* [apertium][15] - Quickly translate the selected text into other languages
 * [autocomplete][16] - This plugin is an example of an input assistant for ONLYOFFICE editors
-* [deepl][17] - Translate the selected text into other languages. Сопровождающий документ по плагину.
+* [deepl][17] - Translate the selected text into other languages
 * [glavred][18] - Users write the text, and the editor-in-chief finds extra words and suggests what to do with them (*P7)
-* [html][19] - Get your document content as HTML code, modify it, and paste back to the document
-* [telegram][20] - Use Telegram for instant messaging within ONLYOFFICE editors interface
-* [typograf][21] - The Typograf plugin allows preparing your text for publishing by correcting typography
-* [wordscounter][22] - Count words, characters (with/without spaces), and paragraphs in the selected part of your document
+* [grammalecte][19] - Find and correct grammar and style mistakes
+* [html][20] - Get your document content as HTML code, modify it, and paste back to the document
+* [languagetool][21] - Find and correct grammar and style mistakes
+* [rainbow][22] - Communicate with your team, exchange instant messages and make video and voice calls using Rainbow right in the ONLYOFFICE editors
+* [telegram][23] - Use Telegram for instant messaging within ONLYOFFICE editors interface
+* [typograf][24] - The Typograf plugin allows preparing your text for publishing by correcting typography
+* [wordscounter][25] - Count words, characters (with/without spaces), and paragraphs in the selected part of your document
 
 ## In developing
 * canva
-* [clipart][23]
-* [doc2md][24]
-* [grammalecte][25]
-* [languagetool][26]
-* [pixabay][27]
-* [rainbow][28]
+* [clipart][26]
+* [doc2md][27]
+* [pixabay][28]
 * [speechrecognition][29]
 * [zoom][30]
 
@@ -53,15 +53,15 @@
 [16]: https://github.com/ONLYOFFICE/plugin-autocomplete
 [17]: https://github.com/ONLYOFFICE/plugin-deepl
 [18]: https://github.com/ONLYOFFICE/plugin-glavred
-[19]: https://github.com/ONLYOFFICE/plugin-html
-[20]: https://github.com/ONLYOFFICE/plugin-telegram
-[21]: https://github.com/ONLYOFFICE/plugin-typograf
-[22]: https://github.com/ONLYOFFICE/plugin-wordscounter
-[23]: https://github.com/ONLYOFFICE/plugin-clipart
-[24]: https://github.com/ONLYOFFICE/plugin-doc2md
-[25]: https://github.com/ONLYOFFICE/plugin-grammalecte
-[26]: https://github.com/ONLYOFFICE/plugin-languagetool
-[27]: https://github.com/ONLYOFFICE/plugin-pixabay
-[28]: https://github.com/ONLYOFFICE/plugin-rainbow
+[19]: https://github.com/ONLYOFFICE/plugin-grammalecte
+[20]: https://github.com/ONLYOFFICE/plugin-html
+[21]: https://github.com/ONLYOFFICE/plugin-languagetool
+[22]: https://github.com/ONLYOFFICE/plugin-rainbow
+[23]: https://github.com/ONLYOFFICE/plugin-telegram
+[24]: https://github.com/ONLYOFFICE/plugin-typograf
+[25]: https://github.com/ONLYOFFICE/plugin-wordscounter
+[26]: https://github.com/ONLYOFFICE/plugin-clipart
+[27]: https://github.com/ONLYOFFICE/plugin-doc2md
+[28]: https://github.com/ONLYOFFICE/plugin-pixabay
 [29]: https://github.com/ONLYOFFICE/plugin-speechrecognition
 [30]: https://github.com/ONLYOFFICE/plugin-zoom
