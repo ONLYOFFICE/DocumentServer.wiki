@@ -31,9 +31,10 @@
 * canva
 * [clipart][26]
 * [doc2md][27]
-* [pixabay][28]
-* [speechrecognition][29]
-* [zoom][30]
+* [jitsi][28]
+* [pixabay][29]
+* [speechrecognition][30]
+* [zoom][31]
 
 [1]: https://github.com/ONLYOFFICE/DocumentServer
 [2]: https://github.com/ONLYOFFICE/plugin-highlightcode
@@ -62,6 +63,7 @@
 [25]: https://github.com/ONLYOFFICE/plugin-wordscounter
 [26]: https://github.com/ONLYOFFICE/plugin-clipart
 [27]: https://github.com/ONLYOFFICE/plugin-doc2md
-[28]: https://github.com/ONLYOFFICE/plugin-pixabay
-[29]: https://github.com/ONLYOFFICE/plugin-speechrecognition
-[30]: https://github.com/ONLYOFFICE/plugin-zoom
+[28]: https://github.com/ONLYOFFICE/plugin-jitsi
+[29]: https://github.com/ONLYOFFICE/plugin-pixabay
+[30]: https://github.com/ONLYOFFICE/plugin-speechrecognition
+[31]: https://github.com/ONLYOFFICE/plugin-zoom
