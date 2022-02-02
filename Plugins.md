@@ -34,8 +34,9 @@
 * [doc2md][28]
 * [drawio][29]
 * [pixabay][30]
-* [speechrecognition][31]
-* [zoom][32]
+* [screencapture][31]
+* [speechrecognition][32]
+* [zoom][33]
 
 [1]: https://github.com/ONLYOFFICE/DocumentServer
 [2]: https://github.com/ONLYOFFICE/plugin-highlightcode
@@ -67,5 +68,6 @@
 [28]: https://github.com/ONLYOFFICE/plugin-doc2md
 [29]: https://github.com/ONLYOFFICE/plugin-drawio
 [30]: https://github.com/ONLYOFFICE/plugin-pixabay
-[31]: https://github.com/ONLYOFFICE/plugin-speechrecognition
-[32]: https://github.com/ONLYOFFICE/plugin-zoom
+[31]: https://github.com/ONLYOFFICE/plugin-screencapture
+[32]: https://github.com/ONLYOFFICE/plugin-speechrecognition
+[33]: https://github.com/ONLYOFFICE/plugin-zoom
