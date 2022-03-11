@@ -18,21 +18,21 @@
 * [apertium][15] - Quickly translate the selected text into other languages
 * [autocomplete][16] - This plugin is an example of an input assistant for ONLYOFFICE editors
 * [deepl][17] - Translate the selected text into other languages
-* [glavred][18] - Users write the text, and the editor-in-chief finds extra words and suggests what to do with them (*P7)
-* [grammalecte][19] - Find and correct grammar and style mistakes
-* [html][20] - Get your document content as HTML code, modify it, and paste back to the document
-* [jitsi][21] - Make audio and video calls right in the editors.
-* [languagetool][22] - Find and correct grammar and style mistakes
-* [rainbow][23] - Communicate with your team, exchange instant messages and make video and voice calls using Rainbow right in the ONLYOFFICE editors
-* [telegram][24] - Use Telegram for instant messaging within ONLYOFFICE editors interface
-* [typograf][25] - The Typograf plugin allows preparing your text for publishing by correcting typography
-* [wordscounter][26] - Count words, characters (with/without spaces), and paragraphs in the selected part of your document
+* [drawio][18] - Create, edit and paste diagrams into document
+* [glavred][19] - Users write the text, and the editor-in-chief finds extra words and suggests what to do with them (*P7)
+* [grammalecte][20] - Find and correct grammar and style mistakes
+* [html][21] - Get your document content as HTML code, modify it, and paste back to the document
+* [jitsi][22] - Make audio and video calls right in the editors
+* [languagetool][23] - Find and correct grammar and style mistakes
+* [rainbow][24] - Communicate with your team, exchange instant messages and make video and voice calls using Rainbow right in the ONLYOFFICE editors
+* [telegram][25] - Use Telegram for instant messaging within ONLYOFFICE editors interface
+* [typograf][26] - The Typograf plugin allows preparing your text for publishing by correcting typography
+* [wordscounter][27] - Count words, characters (with/without spaces), and paragraphs in the selected part of your document
 
 ## In developing
 * canva
-* [clipart][27]
-* [doc2md][28]
-* [drawio][29]
+* [clipart][28]
+* [doc2md][29]
 * [pixabay][30]
 * [screencapture][31]
 * [speechrecognition][32]
@@ -55,18 +55,18 @@
 [15]: https://github.com/ONLYOFFICE/plugin-apertium
 [16]: https://github.com/ONLYOFFICE/plugin-autocomplete
 [17]: https://github.com/ONLYOFFICE/plugin-deepl
-[18]: https://github.com/ONLYOFFICE/plugin-glavred
-[19]: https://github.com/ONLYOFFICE/plugin-grammalecte
-[20]: https://github.com/ONLYOFFICE/plugin-html
-[21]: https://github.com/ONLYOFFICE/plugin-jitsi
-[22]: https://github.com/ONLYOFFICE/plugin-languagetool
-[23]: https://github.com/ONLYOFFICE/plugin-rainbow
-[24]: https://github.com/ONLYOFFICE/plugin-telegram
-[25]: https://github.com/ONLYOFFICE/plugin-typograf
-[26]: https://github.com/ONLYOFFICE/plugin-wordscounter
-[27]: https://github.com/ONLYOFFICE/plugin-clipart
-[28]: https://github.com/ONLYOFFICE/plugin-doc2md
-[29]: https://github.com/ONLYOFFICE/plugin-drawio
+[18]: https://github.com/ONLYOFFICE/plugin-drawio
+[19]: https://github.com/ONLYOFFICE/plugin-glavred
+[20]: https://github.com/ONLYOFFICE/plugin-grammalecte
+[21]: https://github.com/ONLYOFFICE/plugin-html
+[22]: https://github.com/ONLYOFFICE/plugin-jitsi
+[23]: https://github.com/ONLYOFFICE/plugin-languagetool
+[24]: https://github.com/ONLYOFFICE/plugin-rainbow
+[25]: https://github.com/ONLYOFFICE/plugin-telegram
+[26]: https://github.com/ONLYOFFICE/plugin-typograf
+[27]: https://github.com/ONLYOFFICE/plugin-wordscounter
+[28]: https://github.com/ONLYOFFICE/plugin-clipart
+[29]: https://github.com/ONLYOFFICE/plugin-doc2md
 [30]: https://github.com/ONLYOFFICE/plugin-pixabay
 [31]: https://github.com/ONLYOFFICE/plugin-screencapture
 [32]: https://github.com/ONLYOFFICE/plugin-speechrecognition
