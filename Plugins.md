@@ -33,11 +33,12 @@
 ## In developing
 * canva
 * [clipart][29]
-* [pixabay][30]
-* [screencapture][31]
-* [speechrecognition][32]
-* [termef][33]
-* [zoom][34]
+* [mathtype][30]
+* [pixabay][31]
+* [screencapture][32]
+* [speechrecognition][33]
+* [termef][34]
+* [zoom][35]
 
 [1]: https://github.com/ONLYOFFICE/DocumentServer
 [2]: https://github.com/ONLYOFFICE/plugin-highlightcode
@@ -68,8 +69,9 @@
 [27]: https://github.com/ONLYOFFICE/plugin-typograf
 [28]: https://github.com/ONLYOFFICE/plugin-wordscounter
 [29]: https://github.com/ONLYOFFICE/plugin-clipart
-[30]: https://github.com/ONLYOFFICE/plugin-pixabay
-[31]: https://github.com/ONLYOFFICE/plugin-screencapture
-[32]: https://github.com/ONLYOFFICE/plugin-speechrecognition
-[33]: https://github.com/ONLYOFFICE/plugin-termef
-[34]: https://github.com/ONLYOFFICE/plugin-zoom
+[30]: https://github.com/ONLYOFFICE/plugin-mathtype
+[31]: https://github.com/ONLYOFFICE/plugin-pixabay
+[32]: https://github.com/ONLYOFFICE/plugin-screencapture
+[33]: https://github.com/ONLYOFFICE/plugin-speechrecognition
+[34]: https://github.com/ONLYOFFICE/plugin-termef
+[35]: https://github.com/ONLYOFFICE/plugin-zoom
