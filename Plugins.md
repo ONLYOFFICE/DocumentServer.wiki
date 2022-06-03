@@ -36,7 +36,8 @@
 * [pixabay][30]
 * [screencapture][31]
 * [speechrecognition][32]
-* [zoom][33]
+* [termef][33]
+* [zoom][34]
 
 [1]: https://github.com/ONLYOFFICE/DocumentServer
 [2]: https://github.com/ONLYOFFICE/plugin-highlightcode
@@ -70,4 +71,5 @@
 [30]: https://github.com/ONLYOFFICE/plugin-pixabay
 [31]: https://github.com/ONLYOFFICE/plugin-screencapture
 [32]: https://github.com/ONLYOFFICE/plugin-speechrecognition
-[33]: https://github.com/ONLYOFFICE/plugin-zoom
+[33]: https://github.com/ONLYOFFICE/plugin-termef
+[34]: https://github.com/ONLYOFFICE/plugin-zoom
