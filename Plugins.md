@@ -15,16 +15,16 @@
 * [wordpress][14] - The WordPress plugin allows users to publish documents as articles on their WordPress websites directly
 
 [1]: https://github.com/ONLYOFFICE/DocumentServer
-[2]: https://github.com/ONLYOFFICE/plugin-highlightcode
-[3]: https://github.com/ONLYOFFICE/plugin-macros
-[4]: https://github.com/ONLYOFFICE/plugin-mendeley
-[5]: https://github.com/ONLYOFFICE/plugin-ocr
-[6]: https://github.com/ONLYOFFICE/plugin-photoeditor
-[7]: https://github.com/ONLYOFFICE/plugin-speech
-[8]: https://github.com/ONLYOFFICE/plugin-thesaurus
-[9]: https://github.com/ONLYOFFICE/plugin-translator
-[10]: https://github.com/ONLYOFFICE/plugin-youtube
-[11]: https://github.com/ONLYOFFICE/plugin-zotero
-[12]: https://github.com/ONLYOFFICE/plugin-easybib
+[2]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/highlightcode
+[3]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/macros
+[4]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/mendeley
+[5]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/ocr
+[6]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/photoeditor
+[7]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/speech
+[8]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/thesaurus
+[9]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/translator
+[10]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/youtube
+[11]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/zotero
+[12]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/easybib
 [13]: https://onlyoffice.com/workspace.aspx
-[14]: https://github.com/ONLYOFFICE/plugin-wordpress
+[14]: https://github.com/ONLYOFFICE/onlyoffice.github.io/tree/master/sdkjs-plugins/content/wordpress
